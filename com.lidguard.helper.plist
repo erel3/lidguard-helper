@@ -4,6 +4,9 @@
 <dict>
   <key>Label</key>
   <string>com.lidguard.helper</string>
+  <!-- Without this, Login Items lists the bare binary under the signing name, not LidGuard -->
+  <key>AssociatedBundleIdentifiers</key>
+  <string>com.akim.lidguard</string>
   <key>ProgramArguments</key>
   <array>
     <string>INSTALL_PATH/lidguard-helper</string>
